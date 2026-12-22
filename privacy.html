@@ -17,9 +17,10 @@ viewers or other users.</p>
 <li><strong>YouTube (YouTube API Services):</strong> uploading the channel's own videos and setting their metadata,
 thumbnails, captions, playlists and schedules; reading the channel's own video and analytics data (views, watch time,
 retention, likes, subscribers gained).</li>
-<li><strong>Instagram (Instagram API with Instagram Login):</strong> publishing the channel's own Reels with their
-captions and covers; reading the channel's own account name and publishing quota. While a Reel is being published,
-its video file is placed for a few minutes at a public GitHub address so Instagram can fetch it, then deleted.</li>
+<li><strong>Instagram (Instagram API, through Meta's Facebook Login for Business):</strong> publishing the channel's
+own Reels with their captions and covers; reading the channel's own account name and publishing quota. While a Reel
+is being published, its cover image is placed for a few minutes at a public GitHub address so Instagram can fetch
+it, then deleted.</li>
 <li><strong>TikTok (Content Posting API):</strong> posting the channel's own videos with their captions; reading basic
 information about the channel's own account.</li>
 </ul>
@@ -36,7 +37,7 @@ which topics to make next.</p>
 <h2 id="data-deletion">Removing access and data</h2>
 <p>Access can be revoked at any time from the Google security settings page,
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, from Instagram's settings
-(Website permissions, then Apps and websites) and from TikTok's settings (Security and permissions, then Apps). When access is revoked, the stored tokens stop working and are deleted from the
+(Website permissions, then Apps and websites) and Meta's Business settings (Integrations, then Connected apps) and from TikTok's settings (Security and permissions, then Apps). When access is revoked, the stored tokens stop working and are deleted from the
 channel's computer, together with any stored API data, within 7 days. Stored API data is refreshed or deleted at least
 every 30 days, as the YouTube API Services policies require.</p>
 <h2>The website</h2>
